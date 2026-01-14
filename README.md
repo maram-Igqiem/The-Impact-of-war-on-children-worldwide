@@ -6,7 +6,7 @@ The data was collected from publicly available sources, cleaned and processed us
 
 ## Data
 
-Source: Public datasets from [insert source names or links].
+Source: Public datasets
 
 Processing: Data was cleaned, filtered, and aggregated using Python (Pandas).
 
